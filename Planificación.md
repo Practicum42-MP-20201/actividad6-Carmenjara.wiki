@@ -20,3 +20,10 @@ Actividades logradas: Diseño inicial en Flutter, creación de pestañas de nave
 Hito más importante de la semana: Exposición del trabajo al tribunal
 
 Actividades por lograr: Documentación de la parte móvil, arreglar aplicación
+
+### Documentación: Planificación semana 14: 13 al 19 de julio 2020
+![Semana 15](https://github.com/Practicum42-MP-20201/actividad6-Carmenjara/blob/master/Semana%2015.png)
+
+Hito más importante de la semana: Exposición del TT al tribunal
+
+Actividades por lograr: Documentación de la parte móvil, Informe de avance de TT
