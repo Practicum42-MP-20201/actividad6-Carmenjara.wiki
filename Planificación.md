@@ -21,9 +21,16 @@ Hito más importante de la semana: Exposición del trabajo al tribunal
 
 Actividades por lograr: Documentación de la parte móvil, arreglar aplicación
 
-### Documentación: Planificación semana 14: 13 al 19 de julio 2020
+### Documentación: Planificación semana 15: 20 al 26 de julio 2020
 ![Semana 15](https://github.com/Practicum42-MP-20201/actividad6-Carmenjara/blob/master/Semana%2015.png)
 
 Hito más importante de la semana: Exposición del TT al tribunal
 
 Actividades por lograr: Documentación de la parte móvil, Informe de avance de TT
+
+### Desarrollo: Planificación semana 16: 27 de julio al 02 de agosto 2020
+![Semana 16](https://github.com/Practicum42-MP-20201/actividad6-Carmenjara/blob/master/semana16.png)
+
+Hito más importante de la semana: Registro de kilometraje diario en App móvil
+
+Actividades por lograr: Terminar documentación de la parte móvil, consumir adecuadamente Api
