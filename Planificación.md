@@ -34,3 +34,6 @@ Actividades por lograr: Documentación de la parte móvil, Informe de avance de 
 Hito más importante de la semana: Registro de kilometraje diario en App móvil
 
 Actividades por lograr: Terminar documentación de la parte móvil, consumir adecuadamente Api
+
+### Desarrollo: Planificación final desde el 03 de agosto al 07 de septiembre de 2020
+![Planificación final](https://github.com/Practicum42-MP-20201/actividad6-Carmenjara/blob/master/plaficicacionFinal.png)
